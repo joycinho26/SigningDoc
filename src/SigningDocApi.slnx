@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SigningDoc.Application/SigningDoc.Application.csproj" />
+  <Project Path="SigningDoc.Domain/SigningDoc.Domain.csproj" />
+  <Project Path="SigningDoc.Infrastructure/SigningDoc.Infrastructure.csproj" />
+  <Project Path="SigningDocApi/SigningDocApi.csproj" />
+</Solution>
