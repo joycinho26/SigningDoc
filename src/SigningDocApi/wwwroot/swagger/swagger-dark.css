@@ -1,0 +1,23 @@
+﻿/* wwwroot/swagger/swagger-dark.css */
+body {
+    background-color: #1a1a1a !important;
+    color: #e0e0e0 !important;
+}
+
+.swagger-ui {
+    background-color: #1a1a1a !important;
+    filter: invert(88%) hue-rotate(180deg);
+}
+
+    /* Fix images, code snippets, and specific UI elements from looking over-inverted */
+    .swagger-ui .topbar,
+    .swagger-ui .info .title,
+    .swagger-ui .model-box,
+    .swagger-ui img,
+    .swagger-ui .microlight {
+        filter: invert(100%) hue-rotate(180deg) !important;
+    }
+
+    .swagger-ui .opblock .opblock-summary-method {
+        background: #4a4a4a !important;
+    }
